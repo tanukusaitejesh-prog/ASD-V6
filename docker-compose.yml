@@ -1,0 +1,10 @@
+services:
+  asd-diagnostic-app:
+    build: .
+    container_name: asd_diagnostic_app
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./results:/app/results
+    restart: unless-stopped

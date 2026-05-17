@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git
+.gitignore
+.dockerignore
+app_debug.log
+uploads/processed_npy/*
+temp_predict_*
+*.mp4
+*.avi
